@@ -95,7 +95,7 @@ El análisis reveló patrones estacionales claros, categorías y productos domin
 
 Puedes revisar el análisis completo en el notebook  
 
-🔗 [Notebook en Colab](https://github.com/manumunozi/proyecto_Analista_Datos/blob/main/Analisis_Ventas_Neptuno.ipynb)
+🔗 [Notebook en Colab](Analisis_Ventas_Neptuno.ipynb)
 
 
 # 📊 Proyecto de Análisis de Ventas con Power BI y Python
@@ -112,20 +112,20 @@ en el x estan la diferencia porcentual de cada con respecto al año anterior. Ha
 y una linea vertical que calcula el promedio de ventas de productos segun año-mes. Cada circulo representa un producto 
 el color depende en que cuadrante este y el tamaño del numero de pedidos.
 
-![Relacion ventas](https://github.com/manumunozi/proyecto_Analista_Datos/blob/main/grafico%20dispersi%C3%B3n.png)
+![Relacion ventas](https://github.com/AshleyMaureira/ANALISIS_DATOS_2/blob/main/Img/G1.png)
 
 📌 Ventas por categoría y año-mes  
 
-![Ventas por Categoria](https://github.com/manumunozi/proyecto_Analista_Datos/blob/main/Grafico%20Columnas.png)
+![Ventas por Categoria](https://github.com/AshleyMaureira/ANALISIS_DATOS_2/blob/main/Img/G2.png)
 
 📌 Ventas por  año-mes  y categoría
 
-![Ventas por Categoría](https://github.com/manumunozi/proyecto_Analista_Datos/blob/main/Graficos%20Barra.png)
+![Ventas por Categoría](https://github.com/AshleyMaureira/ANALISIS_DATOS_2/blob/main/Img/G3.png)
 ---
 
 ## 📈 Dashboard en Power BI  
 
-🔗 [Ver Reporte en Power BI](https://app.powerbi.com/view?r=eyJrIjoiMDRlYWM2MDctY2YwMi00ZTFjLWFmMDYtZDE4MjE5MzM0ZDYyIiwidCI6ImI1ZDc4OTI3LTI1ZDAtNDRhOS04MzcwLWQ4NmU1N2M3YmE5NiIsImMiOjR9)
+🔗 [Ver Reporte en Power BI](https://app.powerbi.com/groups/me/reports/c805befd-98ef-4fe8-b41c-d4c49c0c66f5/9f756fbc172e5a02b7af?experience=power-bi)
 
 
 
